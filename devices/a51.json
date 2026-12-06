@@ -1,0 +1,12 @@
+{
+  "response": [
+    {
+      "timestamp": 1796553656,
+      "filename": "XT-OSS-1.5-a51-ota.zip",
+      "md5": "b8545eb0d6eb71375d2462ef09c7d7ad",
+      "size": 1556143644,
+      "download": "https://github.com/XtrComSu/XT-OSS-OTA/releases/download/1.5/XT-OSS-1.5-a51-ota.zip",
+      "version": "XT-OSS 1.5"
+    }
+  ]
+}
